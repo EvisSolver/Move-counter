@@ -37,6 +37,8 @@ def move_ball(ball_name, frame, frame_idx):
     Balls[f"{ball_name}"]["x"] += Balls[f"{ball_name}"]["x_speed"]
     Balls[f"{ball_name}"]["y"] += Balls[f"{ball_name}"]["y_speed"]
 
+    new_side = side(ball["x"])
+
     cv2.circle(frame, (ball["x"], ball["y"]), ball["radius"], ball["color"], -1)
 
 
