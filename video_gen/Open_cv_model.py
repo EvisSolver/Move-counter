@@ -32,6 +32,8 @@ def move_ball(ball_name, frame, frame_idx):
     ):
         Balls[f"{ball_name}"]["y_speed"] *= -1
 
+    old_side = side(ball["x"])
+
     Balls[f"{ball_name}"]["x"] += Balls[f"{ball_name}"]["x_speed"]
     Balls[f"{ball_name}"]["y"] += Balls[f"{ball_name}"]["y_speed"]
 
